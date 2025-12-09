@@ -1,0 +1,8 @@
+<ion-content>
+  <div class="container my-5 pt-5 mt-5">
+    <ion-button class="close" (click)="dismiss()"><i class="fa-solid fa-circle-left"></i></ion-button>
+    <h2 *ngIf="selectedDream">{{ selectedDream.title }}</h2>
+    <img *ngIf="selectedDream && selectedDream.dreamImage" [src]="selectedDream.dreamImage" alt="Dream Image" class="dreamimage img-fluid" />
+    <ion-button class="showmore" expand="full" (click)="goToDreamSummary()">{{ 'SHOW_MORE_BUTTON' | translate }}</ion-button>
+  </div>
+</ion-content>

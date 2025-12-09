@@ -1,0 +1,7 @@
+{
+  "name": "miragemurmurs",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

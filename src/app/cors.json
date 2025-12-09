@@ -1,0 +1,12 @@
+[
+  {
+    "origin": [
+      "http://localhost:8100",
+      "capacitor://localhost",
+      "http://10.0.2.2:8100"
+    ],
+    "responseHeader": ["Content-Type", "Authorization"],
+    "method": ["GET", "POST", "PUT", "DELETE"],
+    "maxAgeSeconds": 3600
+  }
+]

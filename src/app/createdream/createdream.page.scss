@@ -1,0 +1,103 @@
+.ki-checkbox {
+  background-color: #0d0e31 !important;
+  margin-left: 5%;
+}
+
+input {
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+.ki-senden {
+  --ion-background-color: rgba(108, 45, 215, 0.76);
+  background-color: rgba(108, 45, 215, 0.76);
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+  margin-bottom: 5% !important;
+  margin-top: 5%;
+}
+.mat-datepicker-content {
+  background-color: #9269d0 !important;
+  color: black !important;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+::ng-deep .mat-calendar-body-selected {
+  background-color: #1abc9c !important;
+  color: #0d0e31 !important;
+}
+::ng-deep .mat-datepicker-content {
+  background-color: rgb(108, 45, 215) !important;
+  color: black !important;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+:root {
+  --ion-color-primary: #1abc9c;
+  --ion-background-color: #0d0e31;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(26, 188, 156, 0.5);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h5, p, ion-label, ion-select-option, ion-button {
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+.loading-spinner-container {
+  --ion-background-color: #1abc9c;
+  --ion-color-primary: #0d0e31;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+
+.loading-spinner {
+  --width: 50px;
+  --height: 50px;
+}
+
+.loading-text {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #0d0e31;
+}
+
+::ng-deep .occupied-date {
+  background-color: rgb(44, 17, 89) !important;
+  border-radius: 50%;
+}
+
+.occupied-date {
+  background-color: rgb(44, 17, 89) !important;
+  border-radius: 50%;
+}
+
+.container {
+  margin-bottom: 80px;
+}
+.check-text {
+  color: #1abc9c;
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+.custom-alert {
+  --background: #0d0e31;
+  --color: white;
+  font-size: 20px;
+}
+.bewertung {
+  font-size: 20px;
+}
+

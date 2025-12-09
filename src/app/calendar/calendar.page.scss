@@ -1,0 +1,17 @@
+#calendar {
+  width: 100%;
+  height: 500px;
+}
+.container {
+  padding: 10px;
+}
+
+:host ::ng-deep{
+  .fc .fc-daygrid-day.fc-day-today {
+    background: rgba(108, 45, 215, 0.76);
+  }
+}
+
+#calendar {
+  max-height: 80%;
+}

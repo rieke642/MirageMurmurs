@@ -1,0 +1,17 @@
+h5, p, ion-label, ion-select-option, ion-button, label {
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+.container {
+  margin-bottom: 80px;
+}
+.speicherbutton {
+  margin-bottom: 15% !important;
+  --ion-background-color: rgba(108, 45, 215, 0.76);
+  background-color: rgba(108, 45, 215, 0.76);
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+}
+.custom-alert {
+  --background: #0d0e31;
+  --color: white;
+  font-size: 20px;
+}

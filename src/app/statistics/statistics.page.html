@@ -1,0 +1,22 @@
+<ion-content>
+  <div class="container mt-5 my-5 text-end">
+    <h1 class="text-center custom-text-shadow">{{ 'MONTHLY_STATISTICS_TITLE' | translate }}</h1>
+    <div class="d-flex justify-content-center mt-4">
+      <div class="d-flex align-items-center">
+        <button class="btn" (click)="changeYear(-1)"><i class="fa-solid fa-circle-arrow-left"></i></button>
+        <span class="mx-3" id="yearDropdown">{{ selectedYear }}</span>
+        <button class="btn" (click)="changeYear(1)"><i class="fa-solid fa-circle-arrow-right"></i></button>
+      </div>
+      <ion-select id="monthDropdown" [(ngModel)]="selectedMonth" name="monthDropdown" (ionChange)="updateChart(selectedMonth)">
+        <ion-select-option *ngFor="let month of months" [value]="month">
+          {{ 'MONTH_' + month.toUpperCase() | translate }}
+        </ion-select-option>
+      </ion-select>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="myChart"></canvas>
+    </div>
+  </div>
+  <div class="spacer"></div>
+</ion-content>

@@ -1,0 +1,23 @@
+h5, p {
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+h5 {
+  color:#1abc9c;
+}
+.container {
+  margin-bottom: 50px;
+}
+.btn {
+  font-size: 15px;
+  --ion-background-color: rgba(108, 45, 215, 0.76);
+  background-color: rgba(108, 45, 215, 0.76);
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+  color: white;
+  margin: 3%;
+  font-family: 'MystischeSchrift', 'sans-serif';
+  border-radius: 1px !important;
+}
+ion-content {
+  overflow-y: auto;
+}
+

@@ -1,0 +1,32 @@
+<ion-content>
+  <div class="overlay">
+
+    <div class="enter-email">
+      <ion-label class="form-label">E-Mail: </ion-label>
+      <ion-textarea
+        id="email"
+        placeholder="dreamer777@sleep.com"
+        rows="1"
+        required>
+      </ion-textarea>
+    </div>
+    <div class="enter-password">
+      <ion-label class="form-label">Passwort: </ion-label>
+      <ion-textarea
+        id="password"
+        placeholder="jf74jqke6jsgug"
+        rows="1"
+        required>
+      </ion-textarea>
+    </div>
+
+    <ion-button class="change_button "(click)="toggleMode()" expand="full">{{ 'TOGGLE_LOGIN_REGISTER' | translate }}</ion-button>
+    <ion-button class="senden" *ngIf="!isLoginMode" (click)="register()" expand="full">{{ 'REGISTER_BUTTON' | translate }}</ion-button>
+    <ion-button class="senden" *ngIf="isLoginMode" (click)="login()" expand="full">{{ 'LOGIN_BUTTON' | translate }}</ion-button>
+
+    <div class="greeting-text">
+      <h2>{{ 'WELCOME_TITLE' | translate }}</h2>
+      <p>{{ 'WELCOME_MESSAGE' | translate }}</p>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.dreamimage {
+  width: 90%;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.close {
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+  border-radius: 50%;
+  margin-bottom: 3%;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.showmore {
+  --ion-background-color: rgba(108, 45, 215, 0.76);
+  background-color: rgba(108, 45, 215, 0.76);
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+  width: 40%;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-family: 'MystischeSchrift', 'sans-serif';
+}

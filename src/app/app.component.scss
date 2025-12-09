@@ -1,0 +1,15 @@
+.navbar {
+  background-color: #334060;
+  border-top: 2px solid #1abc9c;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.nav-item.btn:hover {
+  background-color: #1abc9c;
+  transition: background-color 0.5s;
+}
+.nav-item.btn {
+  color: #ecf0f1;
+  font-size: 30px;
+}
+

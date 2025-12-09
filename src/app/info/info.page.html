@@ -1,0 +1,36 @@
+<ion-content>
+  <div class="container my-5">
+    <h1 class="custom-text-shadow">{{ 'welcome' | translate }}</h1>
+    <div class="custom-text-shadow">
+      {{ 'explore' | translate }}<br>
+      {{ 'document' | translate }}<br>
+      {{ 'collect' | translate }}<br>
+      {{ 'rate' | translate }}<br>
+      {{ 'interpret' | translate }}<br>
+      {{ 'visualize' | translate }}<br>
+      {{ 'archive' | translate }}<br>
+    </div>
+
+
+<div class="settings">
+    <ion-item lines="full">
+      <ion-label>{{ 'language' | translate }}</ion-label>
+      <ion-select [(ngModel)]="selectedLanguage" (ionChange)="changeLanguage()">
+        <ion-select-option value="en">{{ 'ENGLISH' | translate }}</ion-select-option>
+        <ion-select-option value="de">{{ 'GERMAN' | translate }}</ion-select-option>
+      </ion-select>
+    </ion-item>
+
+  <ion-item lines="full" *ngIf="isStorageInitialized" (click)="openTimePicker()">
+    <ion-label>{{ 'reminderTime' | translate }}</ion-label>
+    <ion-note slot="end">{{ selectedTime }}</ion-note>
+  </ion-item>
+
+  <ion-item lines="full">
+    <ion-label>{{ 'dreamReminder' | translate }}</ion-label>
+    <ion-toggle [(ngModel)]="notificationEnabled" (ionChange)="toggleNotification()"></ion-toggle>
+  </ion-item>
+</div>
+  </div>
+  <div class="spacer"></div>
+</ion-content>

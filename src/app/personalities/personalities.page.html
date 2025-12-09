@@ -1,0 +1,23 @@
+<div class="container mt-5 my-5 ">
+  <h1 class="text-center">{{ 'PERSONALITIES_TITLE' | translate }}</h1>
+  <table class="table table-striped">
+    <thead>
+    <tr>
+      <th>#</th>
+      <th>{{ 'NAME' | translate }}</th>
+      <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr *ngFor="let personality of personalities; index as i">
+      <td>{{ i + 1 }}</td>
+      <td (click)="openModal(personality)">{{ personality.name }}</td>
+      <td>
+        <button class="btn btn-danger btn-sm" (click)="deletePersonality(personality)">
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+</div>

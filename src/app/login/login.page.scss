@@ -1,0 +1,90 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(26, 188, 156, 0.5);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.enter-email, .enter-password
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+}
+
+.enter-email
+{
+  top: 5%;
+  color: #0d0e31 !important;
+}
+.enter-password
+{
+  margin-top: 5%;
+  color: #0d0e31 !important;
+}
+
+h5, p, ion-label, ion-select-option, ion-button {
+  font-family: 'MystischeSchrift', 'sans-serif';
+}
+
+ion-label {
+  text-align: center;
+  width: 100%;
+}
+
+ion-textarea {
+  text-align: center;
+  z-index: 1000;
+  color: white;
+  background-color: #0d0e31 !important;
+  border-radius: 8px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  align-self: center;
+  margin: 3%;
+  --placeholder-color: rgba(154, 152, 152, 0.87);
+}
+
+.greeting-text {
+  margin-top: 5%;
+  color: white;
+  text-align: center;
+  font-family: 'MystischeSchrift', 'sans-serif';
+  padding: 20px;
+  z-index: 999;
+}
+
+ion-button {
+  color: white;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  position: relative;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  height: auto;
+  margin-top: 20px;
+}
+.change_button {
+  --ion-color-primary: #0d0e31;
+}
+.senden {
+  --ion-color-primary: rgba(108, 45, 215, 0.76);
+}
+
+.custom-alert {
+  --background: #0d0e31;
+  --color: white;
+  font-size: 20px;
+}
+
+

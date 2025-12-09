@@ -1,0 +1,71 @@
+<ion-content>
+  <div class="container my-5 pt-5 mt-5">
+    <h1 class="text-center custom-text-shadow">{{ 'PERSONALITY_DETAILS_HEADER' | translate }}</h1>
+    <p class="text-center">{{ 'PERSONALITY_DETAILS_DESC' | translate }}</p>
+
+    <form (ngSubmit)="save()">
+      <div class="mb-3">
+        <label for="name" class="form-label">{{ 'PERSON_NAME_LABEL' | translate }}</label>
+        <input
+          type="text"
+          class="form-control"
+          id="name"
+          name="name"
+          placeholder="{{ 'PERSON_NAME_PLACEHOLDER' | translate }}"
+          [(ngModel)]="personality.name"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="appearance" class="form-label">{{ 'APPEARANCE_LABEL' | translate }}</label>
+        <textarea
+          class="form-control"
+          id="appearance"
+          name="appearance"
+          rows="3"
+          placeholder="{{ 'APPEARANCE_PLACEHOLDER' | translate }}"
+          [(ngModel)]="personality.appearance"
+          required
+        ></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label for="traits" class="form-label">{{ 'TRAITS_LABEL' | translate }}</label>
+        <textarea
+          class="form-control"
+          id="traits"
+          name="traits"
+          rows="3"
+          placeholder="{{ 'TRAITS_PLACEHOLDER' | translate }}"
+          [(ngModel)]="personality.traits"
+          required
+        ></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label for="role" class="form-label">{{ 'ROLE_LABEL' | translate }}</label>
+        <select
+          class="form-select"
+          id="role"
+          name="role"
+          [(ngModel)]="personality.role"
+          required
+        >
+          <option selected disabled>{{ 'SELECT_ROLE' | translate }}</option>
+          <option value="Family">{{ 'ROLE_FAMILY' | translate }}</option>
+          <option value="Friend">{{ 'ROLE_FRIEND' | translate }}</option>
+          <option value="Colleague">{{ 'ROLE_COLLEAGUE' | translate }}</option>
+          <option value="Stranger">{{ 'ROLE_STRANGER' | translate }}</option>
+          <option value="Other">{{ 'ROLE_OTHER' | translate }}</option>
+        </select>
+      </div>
+
+      <div class="d-flex justify-content-between">
+        <button type="submit" class="btn btn-primary">
+          <i class="fa-solid fa-floppy-disk"></i> {{ 'SAVE_BUTTON' | translate }}
+        </button>
+      </div>
+    </form>
+  </div>
+</ion-content>

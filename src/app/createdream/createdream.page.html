@@ -1,0 +1,87 @@
+<ion-content [fullscreen]="true">
+  <div class="container mt-5 my-5 pt-5">
+    <h1 class="text-center custom-text-shadow">{{ 'newDreamEntry' | translate }}</h1>
+    <form id="dreamForm">
+      <div class="mb-3">
+        <mat-form-field>
+          <input matInput [matDatepicker]="picker" [(ngModel)]="selectedDate" [placeholder]="'chooseDate' | translate" [matDatepickerFilter]="disableOccupiedDates">
+          <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+          <mat-datepicker #picker [dateClass]="dateClass"></mat-datepicker>
+        </mat-form-field>
+      </div>
+
+      <div class="mb-3">
+        <ion-label class="form-label">{{ 'dreamTitle' | translate }}</ion-label>
+        <textarea
+          class="form-control"
+          id="dreamTitle"
+          name="dreamTitle"
+          rows="3"
+          placeholder="{{ 'dreamTitlePlaceholder' | translate }}"
+          [(ngModel)]="dream.title"
+          required
+        ></textarea>
+      </div>
+
+      <div class="mb-3">
+        <ion-label class="form-label">{{ 'dreamDescription' | translate }}</ion-label>
+        <textarea
+          class="form-control"
+          id="dreamDescription"
+          name="dreamDescription"
+          rows="5"
+          placeholder="{{ 'dreamDescriptionPlaceholder' | translate }}"
+          [(ngModel)]="dream.description"
+          required
+        ></textarea>
+      </div>
+
+      <div class="mb-3">
+        <ion-label class="form-label">{{ 'personsInDream' | translate }}</ion-label>
+        <ion-select id="dreamPersonalities" [(ngModel)]="selectedPersonalitiesIds" name="dreamPersonalities" multiple="true">
+          <ion-select-option *ngFor="let personality of personalities" [value]="personality.name">
+            {{ personality.name }}
+          </ion-select-option>
+        </ion-select>
+      </div>
+
+      <div class="mb-3">
+        <ion-range min="0" max="10" id="positiveNegativeScale">
+          <ion-label class="bewertung" slot="start">😢 0</ion-label>
+          <ion-label class="bewertung" slot="end">10 😊</ion-label>
+        </ion-range>
+      </div>
+
+      <div class="mb-3">
+        <ion-range min="0" max="10" id="creativeBoringScale">
+          <ion-label class="bewertung" slot="start">😴 0</ion-label>
+          <ion-label class="bewertung" slot="end">10 🎨</ion-label>
+        </ion-range>
+      </div>
+
+      <div class="mb-3">
+        <ion-range min="0" max="10" id="emotionalDryScale">
+          <ion-label class="bewertung" slot="start">😐 0</ion-label>
+          <ion-label class="bewertung" slot="end">10 💖</ion-label>
+        </ion-range>
+      </div>
+
+      <ion-item class="ki-checkbox">
+        <ion-label class="check-text">{{ 'letAIInterpret' | translate }}</ion-label>
+        <ion-checkbox id="interpretDreamCheck"></ion-checkbox>
+      </ion-item>
+      <ion-item class="ki-checkbox">
+        <ion-label class="check-text">{{ 'generateImage' | translate }}</ion-label>
+        <ion-checkbox id="generateImageCheck"></ion-checkbox>
+      </ion-item>
+      <ion-button class="ki-senden" expand="full" (click)="interprete()"><i class="fa-solid fa-wand-magic-sparkles"></i> {{ 'send' | translate }}</ion-button>
+    </form>
+    <div *ngIf="isLoading" class="overlay">
+      <div class="loading-spinner-container">
+        <ion-spinner name="dots" class="loading-spinner"></ion-spinner>
+        <p class="loading-text"><strong>{{ 'processing' | translate }}</strong></p>
+      </div>
+    </div>
+  </div>
+  <div class="spacer"></div>
+</ion-content>
